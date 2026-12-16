@@ -45,6 +45,7 @@
     "zod": "^4.6.6",
     "@humanfs/node": "^0.16.8",
     "ajv": "^6.14.0",
-    "cross-spawn": "^7.1.0"
+    "cross-spawn": "^7.1.0",
+    "semver": "^7.8.6"
   }
 }
